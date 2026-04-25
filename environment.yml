@@ -1,0 +1,10 @@
+name: gkin-pptx
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - python-pptx
+  - lxml
+  - pillow
+  - pip

@@ -1,0 +1,49 @@
+# .gitignore for GKIN_RWDH_PPTX_Batch
+# Generated on 2026-04-02
+
+# --- Python compiled files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments / env files ---
+.env
+.env.*
+venv/
+ENV/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# --- Conda ---
+.conda/
+conda-meta/
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Generated outputs and media ---
+DOCX/
+PPTX/
+
+# --- Microsoft Office ---
+*.pptx
+*.ppt
+*.docx
+*.doc
+
+# Keep agent skill bundles in Git, even though Office files are ignored elsewhere.
+!.agents/skills/
+!.agents/skills/**
+.agents/skills/**/__pycache__/
+.agents/skills/**/*.py[cod]
+.agents/skills/**/*$py.class
+
+# End of .gitignore
